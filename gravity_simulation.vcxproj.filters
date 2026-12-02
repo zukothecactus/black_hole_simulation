@@ -80,9 +80,6 @@
     </Text>
   </ItemGroup>
   <ItemGroup>
-    <Image Include="..\..\..\..\Pictures\Screenshots\Initial position.png">
-      <Filter>Resource Files\Example Images</Filter>
-    </Image>
     <Image Include="..\..\..\..\Pictures\Screenshots\Curviture example 3.png">
       <Filter>Resource Files\Example Images</Filter>
     </Image>
@@ -90,6 +87,9 @@
       <Filter>Resource Files\Example Images</Filter>
     </Image>
     <Image Include="..\..\..\..\Pictures\Screenshots\Curviture example 1.png">
+      <Filter>Resource Files\Example Images</Filter>
+    </Image>
+    <Image Include="..\..\..\..\Pictures\Screenshots\Initial position 1.png">
       <Filter>Resource Files\Example Images</Filter>
     </Image>
   </ItemGroup>
